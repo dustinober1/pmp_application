@@ -78,7 +78,7 @@ jobs:
         run: npm run test:web-svelte
 
       - name: Upload coverage
-        uses: codecov/codecov-action@v4
+        uses: codecov/codecov-action@v6
         if: always()
         with:
           files: ./packages/web-svelte/coverage/coverage-final.json
